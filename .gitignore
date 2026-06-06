@@ -1,0 +1,24 @@
+# 忽略缓存和系统文件
+__pycache__/
+*.pyc
+
+# 忽略所有训练输出、权重和检查点
+out/
+output/
+checkpoints/
+*.pth
+*.pkl
+
+# 忽略数据集
+dataset/
+*.parquet
+
+# 忽略特定的模型权重目录
+model/siglip2-base-p16-ve/
+
+# 忽略日常测试脚本
+测试.py
+
+# 忽略其他不需要同步的目录
+website/
+docs-minimind-v/
